@@ -14,7 +14,7 @@ O site inclui:
 
 ## 🌐 Acesso ao Projeto
 A versão online estará disponível em breve pelo link:  
-👉 **https://vida-em-equilibrio.vercel.app/**  
+👉 **https://projeto-extensao-iii.vercel.app**  
 
 ---
 
